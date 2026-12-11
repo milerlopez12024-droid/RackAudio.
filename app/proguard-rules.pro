@@ -1,0 +1,2 @@
+-keep class com.proaudiorack.** { *; }
+-keepattributes *Annotation*
